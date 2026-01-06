@@ -1,6 +1,9 @@
 package main
 
-import "fmt"
+import (
+	"fmt"
+	"time"
+)
 
 var phonebook = map[string]string{
 	"Bob":   "8999",
@@ -20,4 +23,13 @@ func main() {
 		fmt.Println("Номер: ", val)
 	}
 	fmt.Println(phonebook)
+}
+type Message struct{
+	Link string `json:"link"`
+	Log :=
+}
+type Log struct {
+	time time.Time
+	CompleteTime time.Time
+	Result string
 }
